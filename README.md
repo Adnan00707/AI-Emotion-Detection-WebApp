@@ -96,17 +96,7 @@ http://127.0.0.1:5000
 
 ---
 
-# Screenshots
 
-## Home Page
-
-Add screenshot here.
-
-## Emotion Detection
-
-Add screenshot here.
-
----
 
 # Future Improvements
 
